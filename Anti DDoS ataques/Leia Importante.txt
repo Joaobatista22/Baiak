@@ -1,0 +1,34 @@
+Como andei por ai e vi que havia muita gente com problemas em relação a ataques SYN Flooder, resolvi fazer essa pequena porém muito eficaz ferramenta.
+
+Como usar ?
+
+1º Abra a ferramenta.
+
+2º Clique em Scanear e pronto, seu server e todas as portas dele está protegida contra os ataques mais conhecidos.
+
+3º Minimize o programa clicando no X para que ele fique em segundo plano no Windows > no canto do relógio, e não feche-o de jeito nenhum.
+
+Aconselho esperar o scaneamento por completo para começar a fazer os testes.
+
+Em IP Address, não muda nada, deixe o que já estiver aparecendo, esse é o ip certo.
+
+
+Por ser simples de mais, o programa parece deixar a desejar, mas o que ele faz Gabriel ?
+
+
+Ele simplesmente bloqueia qualquer tipo de conexão com tráfego limitado por mim. A conexão que estiver maior que 
+
+Este tráfego, atacando diretamente a uma porta de seu servidor, é autamente bloqueada. Bloqueando por um tempo também o acesso
+
+Do atacante a sua rede. Enfim, o programa foi testado por mim e está 100%, faça tudo como dito logo acima, e não dará nada de errado!
+
+Espero que é "Simples ferramenta ajude quem estiver com problemas como esses"
+
+Quero deixar bem claro que ataques DDoS podem ser evitados, mas nunca contidos.
+
+
+Atual ferramenta bloqueia: Sprut, Turbinas, dentre outras ferramentas do tipo.
+
+
+by [ADM] Aizen
+Programa by Victor

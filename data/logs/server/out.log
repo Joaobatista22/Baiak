@@ -1,0 +1,97 @@
+[27/1/2019 16:5:35] > Using SHA1 encryption
+[27/1/2019 16:5:35] >> Loading RSA key
+[27/1/2019 16:5:35] >> Starting SQL connection
+[27/1/2019 16:5:36] Failed connecting to database - MYSQL ERROR: Can't connect to MySQL server on 'localhost' (10061) (2003)
+
+[27/1/2019 16:5:36] > ERROR: Couldn't estabilish connection to SQL database!
+[27/1/2019 16:6:35] > Using SHA1 encryption
+[27/1/2019 16:6:35] >> Loading RSA key
+[27/1/2019 16:6:35] >> Starting SQL connection
+[27/1/2019 16:6:35] >> Running Database Manager
+[27/1/2019 16:6:36] > Optimized database.
+[27/1/2019 16:6:36] >> Loading items (OTB)
+[27/1/2019 16:6:36] >> Loading items (XML)
+[27/1/2019 16:6:36] >> Loading groups
+[27/1/2019 16:6:37] >> Loading vocations
+[27/1/2019 16:6:37] >> Loading outfits
+[27/1/2019 16:6:37] >> Loading chat channels
+[27/1/2019 16:6:37] >> Loading script systems
+
+[27/1/2019 16:6:43] [Error - TalkAction Interface] 
+[27/1/2019 16:6:43] data/talkactions/scripts/gamemaster.lua
+[27/1/2019 16:6:43] Description: 
+[27/1/2019 16:6:43] (LuaInterface::luaCreateConditionObject) Condition not found
+
+[27/1/2019 16:6:43] [Error - TalkAction Interface] 
+[27/1/2019 16:6:43] data/talkactions/scripts/gamemaster.lua
+[27/1/2019 16:6:43] Description: 
+[27/1/2019 16:6:43] (LuaInterface::luaCreateConditionObject) Condition not found
+
+[27/1/2019 16:6:43] [Error - TalkAction Interface] 
+[27/1/2019 16:6:43] data/talkactions/scripts/gamemaster.lua
+[27/1/2019 16:6:43] Description: 
+[27/1/2019 16:6:43] (LuaInterface::luaCreateConditionObject) Condition not found
+
+[27/1/2019 16:6:43] [Error - TalkAction Interface] 
+[27/1/2019 16:6:43] data/talkactions/scripts/gamemaster.lua
+[27/1/2019 16:6:43] Description: 
+[27/1/2019 16:6:43] (LuaInterface::luaSetConditionParam) Condition not found
+
+[27/1/2019 16:6:43] [Error - TalkAction Interface] 
+[27/1/2019 16:6:43] data/talkactions/scripts/gamemaster.lua
+[27/1/2019 16:6:43] Description: 
+[27/1/2019 16:6:43] (LuaInterface::luaSetConditionParam) Condition not found
+
+[27/1/2019 16:6:43] [Error - TalkAction Interface] 
+[27/1/2019 16:6:43] data/talkactions/scripts/gamemaster.lua
+[27/1/2019 16:6:43] Description: 
+[27/1/2019 16:6:43] (LuaInterface::luaCreateConditionObject) Condition not found
+
+[27/1/2019 16:6:43] [Error - TalkAction Interface] 
+[27/1/2019 16:6:43] data/talkactions/scripts/gamemaster.lua
+[27/1/2019 16:6:43] Description: 
+[27/1/2019 16:6:43] (LuaInterface::luaCreateConditionObject) Condition not found
+
+[27/1/2019 16:6:43] [Error - TalkAction Interface] 
+[27/1/2019 16:6:43] data/talkactions/scripts/gamemaster.lua
+[27/1/2019 16:6:43] Description: 
+[27/1/2019 16:6:43] (LuaInterface::luaCreateConditionObject) Condition not found
+
+[27/1/2019 16:6:43] [Error - TalkAction Interface] 
+[27/1/2019 16:6:43] data/talkactions/scripts/gamemaster.lua
+[27/1/2019 16:6:43] Description: 
+[27/1/2019 16:6:43] (LuaInterface::luaSetConditionParam) Condition not found
+
+[27/1/2019 16:6:43] [Error - TalkAction Interface] 
+[27/1/2019 16:6:43] data/talkactions/scripts/gamemaster.lua
+[27/1/2019 16:6:43] Description: 
+[27/1/2019 16:6:43] (LuaInterface::luaSetConditionParam) Condition not found
+[27/1/2019 16:6:44] [Error - CreatureEvent::configureEvent] No valid type for creature event.channeljoin
+[27/1/2019 16:6:44] [Warning - BaseEvents::loadFromXml] Cannot configure an event
+[27/1/2019 16:6:44] [Error - CreatureEvent::configureEvent] No valid type for creature event.mailreceive
+[27/1/2019 16:6:44] [Warning - BaseEvents::loadFromXml] Cannot configure an event
+[27/1/2019 16:6:44] [Error - CreatureEvent::configureEvent] No valid type for creature event.throw
+[27/1/2019 16:6:44] [Warning - BaseEvents::loadFromXml] Cannot configure an event
+[27/1/2019 16:6:44] >> Loading mods...
+[27/1/2019 16:6:44] > Loading arena.xml... done.
+[27/1/2019 16:6:44] > Loading buypremium_command.xml... done.
+[27/1/2019 16:6:44] > Loading changender_command.xml... done.
+[27/1/2019 16:6:44] > Loading command-marry.xml... done.
+[27/1/2019 16:6:44] > Loading GuildCast.xml... done.
+[27/1/2019 16:6:44] > 5 mods were loaded.
+[27/1/2019 16:6:44] >> Loading experience stages
+[27/1/2019 16:6:44] >> Loading monsters
+[27/1/2019 16:6:49] >> Loading map and spawns...
+[27/1/2019 16:6:49] > FATAL: OTBM Loader - Could not open the file data/world/IceWars.otbm.
+[4/2/2019 20:26:4] > Using SHA1 encryption
+[4/2/2019 20:26:4] >> Checking software version...failed - could not parse remote file (are you connected to any network?)
+[4/2/2019 20:26:4] >> Loading RSA key
+[4/2/2019 20:26:5] >> Starting SQL connection
+[4/2/2019 20:35:9] > Using SHA1 encryption
+[4/2/2019 20:35:9] >> Checking software version...failed - could not parse remote file (are you connected to any network?)
+[4/2/2019 20:35:9] >> Loading RSA key
+[4/2/2019 20:35:9] >> Starting SQL connection
+[8/2/2019 1:36:18] > Using plaintext encryption
+
+[8/2/2019 1:36:18] > WARNING: This method is completely unsafe!
+[8/2/2019 1:36:18] > Please set encryptionType = "sha1" (or any other available method) in config.lua

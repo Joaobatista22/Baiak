@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<creaturescripts>
+	<!-- Servidor Desenvolvido By Puto -->
+	<!-- Importants -->
+    <event type="look" name="showKD" event="script" value="KillsandDeath.lua"/>
+    <event type="kill" name="Kills" event="script" value="kill.lua"/>
+    <event type="think" name="Thinks" event="script" value="think.lua"/>
+	<event type="login" name="PlayerLogin" event="script" value="login.lua"/>
+	<event type="login" name="FirstItems" event="script" value="firstitems.lua"/>
+	<event type="logout" name="Logout" event="script" value="logout.lua"/>
+	<event type="advance" name="FullHpMana" event="script" value="fullhpmana.lua"/>
+	<event type="advance" name="recompensa" event="script" value="recompensa_level.lua"/>
+	<event type="death" name="huntdeath" event="script" value="death.lua"/>
+	<event type="channeljoin" name="GuildEvents" event="script" value="guild.lua"/>
+	<event type="mailreceive" name="Mail" event="script" value="mail.lua"/>
+	<event type="reportbug" name="SaveReportBug" event="script" value="reportbug.lua"/>
+	<event type="attack" name="attackguild" event="script" value="attackguild.lua"/>
+	<event type="death" name="incendio" event="script" value="incendioMonster.lua"/>
+    	<event type="statschange" name="CombatDodge" event="script" value="dodgecombat.lua"/>
+	<event type="statschange" name="critical" event="script" value="critical.lua"/>
+	<event type="kill" name="taskbk" event="script" value="darkcity.lua"/>
+	<event type="attack" name="staminafiller" script="staminafiller.lua"/>
+	<event type="kill" name="BossKill" event="script" value="bosskill.lua"/>
+
+
+
+
+
+
+
+	<!-- Defend the Towers -->
+	<event type="logout" name="entrosaLogout" event="script" value="warEntrosaLogout.lua"/>
+	<event type="death" name="dttDeath" event="script" value="events/DTT.lua"/> 
+	<event type="PrepareDeath" name="dttPrepare" event="script" value="events/DTT.lua"/>
+	<event type="statschange" name="dttStats" event="script" value="events/DTT.lua"/>
+	<event type="outfit" name="dttOutfit" event="script" value="events/DTT.lua"/>
+	<event type="login" name="dttLogin" event="script" value="events/DTT.lua"/>
+	<event type="kill" name="dttKill" event="script" value="events/DTT.lua"/>	
+	<event type="combat" name="dttCombat" event="script" value="events/DTT.lua"/>
+	
+	<!-- Events -->
+	<event type="statschange" name="FireStorm" event="script" value="events/FireStorm.lua"/>
+	<event type="statschange" name="Zombievent" event="script" value="events/zombie.lua"/>
+	<event type="PrepareDeath" name="DesertDeath" event="script" value="events/DesertWAR.lua"/>
+	<event type="combat" name="DesertCombat" event="script" value="events/DesertWAR.lua"/>	
+	<event type="PrepareDeath" name="Ctf" event="script" value="events/CTF.lua"/>
+	<event type="PrepareDeath" name="BattleDeath" event="script" value="events/Battlefield.lua"/>
+	<event type="combat" name="BattleCombat" event="script" value="events/Battlefield.lua"/>
+	<event type="login" name="bombermanLogin" event="script" value="killuaBomberman.lua"/>
+	<event type="throw" name="bombermanPush" event="script" value="killuaBomberman.lua"/>
+
+	<!--Quests-->	
+	<event type="kill" name="TeleportQuest" event="script" value="tpquest.lua"/>
+	<event type="kill" name="TeleportArena" event="script" value="tparena1.lua"/>	
+</creaturescripts>
